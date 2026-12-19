@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PromptPulse - AI Usage Dashboard</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+
+<body>
+
+    <header>
+        <h1>PromptPulse</h1>
+        <p>AI Usage Monitoring Dashboard</p>
+    </header>
+
+	<div class="stats-container">
+
+	    <div class="stat-card">
+	        <h3>Total Engineers</h3>
+	        <p id="total-engineers">0</p>
+	    </div>
+
+	    <div class="stat-card">
+	        <h3>AI Models</h3>
+	        <p id="total-models">0</p>
+	    </div>
+
+	    <div class="stat-card">
+	        <h3>Usage Records</h3>
+	        <p id="total-usages">0</p>
+	    </div>
+
+	    <div class="stat-card">
+	        <h3>Total Tokens</h3>
+	        <p id="total-tokens">0</p>
+	    </div>
+
+	</div>
+
+    <main>
+
+        <section id="engineers">
+            <h2>Engineers</h2>
+            <div id="engineers-list">
+                Loading engineers...
+            </div>
+        </section>
+
+        <section id="models">
+            <h2>AI Models</h2>
+            <div id="models-list">
+                Loading models...
+            </div>
+        </section>
+
+        <section id="quotas">
+            <h2>Monthly Quotas</h2>
+            <div id="quotas-list">
+                Loading quotas...
+            </div>
+        </section>
+
+        <section id="usages">
+            <h2>Usage History</h2>
+            <div id="usages-list">
+                Loading usage history...
+            </div>
+        </section>
+
+        <section id="assistant">
+            <h2>AI Assistant</h2>
+            <input type="text" id="question"
+                   placeholder="Ask PromptPulse...">
+            <button onclick="askAI()">Send</button>
+            <div id="answer"></div>
+        </section>
+
+    </main>
+
+</body>
+</html>
